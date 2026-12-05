@@ -8,7 +8,9 @@ Con un Apple ID gratuito l'app smette di aprirsi dopo **7 giorni**. In **Noi** e
 3. **SideStore** → **My Apps** → tocca il contatore (**7 DAYS**) di Fragolina. Aspetta la fine.
 4. Puoi disconnettere la VPN.
 
-**Quasi automatico (facoltativo):** SideStore prova a rinnovare da solo in background, ma **non è garantito** (iOS decide, e la VPN deve essere accesa). Un modo che molti usano: l'app **Comandi** → *Automazione* → ogni giorno alle 12:00 → *Apri app* **LocalDevVPN** (connetti) → *Apri* `sidestore://` → attendi. Funziona solo se il telefono è sbloccato e sulla Wi-Fi: fidati dei 6 giorni del promemoria (`docs/rinnovo-fragolina.ics`), non solo dell'automazione.
+**Quasi automatico (facoltativo):** automazione giornaliera in **Comandi rapidi** (Imposta VPN → LocalDevVPN, *Refresh All Apps* di SideStore, Disconnetti), passo-passo in italiano e in inglese in `docs/SIDESTORE.md` punto 5. Non è garantita: tieni d'occhio la scadenza in Noi.
+
+**Se passano i 7 giorni:** se SideStore si apre ancora basta rinnovare dal telefono; se è scaduto anche lui serve il PC **una volta** (iloader → Install SideStore, senza cancellare niente). I dati restano. Dettagli: `docs/SIDESTORE.md` punto 6.
 
 ## Aggiornare Fragolina
 Quando Claude fa una build nuova, la mette su GitHub (canale `latest-build`). In **Noi** compare **"Aggiornamento disponibile (build N)"** → **Aggiorna con SideStore**: si apre SideStore e installa sopra (i dati restano). Serve LocalDevVPN acceso. Se non si apre da solo: SideStore → **+** → scegli l'IPA scaricato da `https://github.com/leonardowork-dev/fragolina/releases/tag/latest-build` (file `Fragolina.ipa`).
@@ -22,4 +24,4 @@ Nota: non ci sono notifiche; l'avviso si vede aprendo **Noi** (si controlla al m
 
 ## Promemoria
 Apri `docs/rinnovo-fragolina.ics` (doppio clic su Windows, o mandalo a Nikole): promemoria ogni 6 giorni. Su iPhone: apri il file → **Aggiungi tutto**.
-Dettagli, fonti e rischi: `docs/RENEWAL.md`.
+Guida completa passo-passo (installazione, rinnovo, automazione, scadenza, aggiornamenti): `docs/SIDESTORE.md`. Confronto dei metodi e rischi: `docs/RENEWAL.md`.

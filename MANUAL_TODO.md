@@ -486,3 +486,9 @@ Cavo, `Fragolina-release.ipa`, stesso Apple ID, "Remove extensions" spento. Clau
 - [ ] Pet: barra del livello sotto i bisogni; a ogni livello nuovo festa; **Guardaroba**: scegli un indumento (sbloccati dal livello 2). Lo vede anche l'altro.
 - [ ] Noi → "Aggiornamento disponibile" compare solo se c'è una build più nuova della tua.
 - [ ] Rinnovo da SideStore (LocalDevVPN → SideStore → 7 DAYS) e widget ancora vivi dopo.
+
+### S11-5. SideStore su tutti e due i telefoni (guida unica)
+Segui **`docs/SIDESTORE.md`** nell'ordine: 1 codice di recupero su ogni telefono → 2 iloader + SideStore (PC, una volta per telefono) → 3 Fragolina dentro SideStore (senza cancellare la vecchia) → 5 automazione giornaliera in Comandi rapidi / Shortcuts. Rinnovo a mano: punto 4. Se passano i 7 giorni: punto 6. Aggiornamenti: punto 7.
+- [ ] Leonardo: SideStore installato, Fragolina con i dati, widget vivi.
+- [ ] Nikole: SideStore installato, Fragolina con i dati, widget vivi.
+- [ ] Automazione provata una volta a mano su tutti e due.
