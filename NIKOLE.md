@@ -1,6 +1,7 @@
 # Fragolina: SideStore una volta sola, poi basta PC (sessione 11)
 
 Idea: il telefono si collega al PC **una volta sola** per mettere **SideStore**. Poi il rinnovo ogni 7 giorni e gli aggiornamenti di Fragolina si fanno **dal telefono**.
+Guida completa e aggiornata (anche menu in inglese per il telefono di Nikole, automazione, cosa fare se scade): **`docs/SIDESTORE.md`**.
 Ordine (importante, non cambiarlo):
 
 ## 0. Prima di tutto: Leonardo (sul SUO telefono, ancora con Sideloadly)
